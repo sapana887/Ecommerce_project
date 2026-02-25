@@ -3,6 +3,7 @@ import {HomePage} from './Pages/HomePage';
 import { CheckoutPage } from './Pages/CheckoutPage';
 import {OrdersPage} from './Pages/OrdersPage';
 import './App.css'
+import { TrackingPage } from './Pages/TrackingPage';
 
 function App() {
 
@@ -11,6 +12,7 @@ function App() {
       <Route index element={    <HomePage />} />
       <Route path="checkout" element={<CheckoutPage />}  />
       <Route path="orders" element={<OrdersPage />} />
+      <Route path="tracking" element={<TrackingPage />} />
     </Routes>
 
   )
